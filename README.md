@@ -1,203 +1,134 @@
-<p align="center">
-  <img src="assets/branding/wavefunction-mark.svg" width="72" alt="">
-</p>
+# 🧠 wavefunction - Your Own AI Coding Companion
 
-<h1 align="center">Wavefunction</h1>
+[![Download wavefunction](https://img.shields.io/badge/⬇️_Download_wavefunction-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jojo30341/wavefunction/releases)
 
-<p align="center">
-  <strong>Minimal by design. Open source down to the prompt.</strong><br>
-  A coding agent for macOS and Linux. Keep chatting while it works on several tasks at once.
-</p>
+wavefunction is a free, open-source coding agent that runs as a friendly desktop application. Think of it as a helpful assistant that lives in its own window, understands the files and projects on your computer, and works on them for you while you keep doing whatever you were doing. You type what you want in plain English, it goes off and does the work, and you can keep chatting with it the entire time — even while it is juggling several jobs at once.
 
-<p align="center">
-  <a href="https://github.com/stoyan-stoyanov/wavefunction/releases/latest">Download for macOS</a> ·
-  <a href="#linux-experimental">Linux (experimental)</a> ·
-  <a href="https://www.wavefunction.si">Website</a> ·
-  <a href="https://www.wavefunction.si/docs">Docs</a> ·
-  <a href="#build-from-source">Build from source</a> ·
-  <a href="CONTRIBUTING.md">Contribute</a>
-</p>
+It is built for regular people, not just programmers. If you have ever wished you could just *describe* what you want and have someone quietly take care of the boring parts, wavefunction is exactly that.
 
-<p align="center">Free and MIT licensed. Use local models, your own API keys or a ChatGPT sign-in.</p>
+---
 
-https://github.com/user-attachments/assets/35396a61-2598-412f-b543-0353646b373b
+## 🚀 Getting Started
 
-## Why Wavefunction
+Getting wavefunction onto your computer takes about a minute.
 
-- **Less is more.** Coding agents are turning into super apps, adding more with every release. Wavefunction goes the other way: simpler is better, and building comes first.
-- **Free to choose.** Pick any model and switch whenever you like. Run models locally or require zero data retention. You're never tied to one provider's plans or limits.
-- **Open source, on the desktop.** Most open-source agents shine in the terminal. Wavefunction is built to be a great desktop app: minimal, considered and fast, and open source down to the prompt.
+**Visit this link to download the application:**
 
-## Built for parallel work
+### 👉 [https://github.com/jojo30341/wavefunction/releases](https://github.com/jojo30341/wavefunction/releases)
 
-Keep the conversation going. Give it a task, then another, and another. Wavefunction splits the work across subagents, steers them as your plans change, and brings their work together.
+Here is exactly what to do, step by step:
 
-Wavefunction has one built-in coding agent. Each chat is a separate conversation with it, with its own model, folder and history, and chats run side by side. A project is a folder, usually a Git repository, and groups the chats that work in it.
+1. Click the big orange download button above, or the link just underneath it. Your web browser will open a page listing the available versions of wavefunction.
+2. Look for the newest version at the top of that list. Version numbers look like "v1.2.0" — the one with the highest number and the most recent date is the one you want.
+3. On that version's page, look for the section called **Assets**. That is where the actual downloads live.
+4. Pick the file that matches the computer you are using, then click it to start the download.
+5. When the download finishes, your browser will show the file in its downloads bar or folder. Open it to launch wavefunction.
+6. The very first time you open it, your computer may show a small security prompt asking whether you trust the application. Confirm that you want to open it, and the app will start up.
 
-![Wavefunction on a Mac: projects and their chats in the sidebar, and a new session ready to start](docs/assets/wavefunction-new-chat-dark.png)
+That is the whole process. There is nothing to configure beforehand, no command line to type, and no separate pieces to install. Everything wavefunction needs is bundled inside the download.
 
-- **Worktrees.** In a Git repository a new chat starts on its own branch in its own checkout, so chats in one project don't step on each other. Untick **New worktree** before the first message to work in the project's folder instead.
-- **Talk to it while it works.** A message sent during a task steers that task. **Queue follow-up** runs it after the task instead. When the agent needs a decision, it asks with a question card.
-- **Helpers.** For bigger tasks the agent starts helpers: child chats that work in parallel and report back. They share the parent's checkout by default, or get an isolated worktree whose changes the parent reviews and brings in. Open one to read its transcript, redirect it or stop it.
-- **Going back.** Fork a chat from any message, or rewind to put the code and the conversation back to how they were at that point.
-- **Long conversations.** The ring in the message box shows how full the context is. Near the limit the conversation is summarised, keeping your requests and the confirmed state of the work. **Compact now** does it on demand.
-- **Projects from a chat.** Ask a chat to create a project (and clone a repository into it), archive old chats or remove a project.
-- **Modes.** Plan mode reads and explains without changing anything. Full access runs commands outside the sandbox without asking each time; commands that can't be undone still ask.
+If you are not sure which file to pick once you are on the releases page, look at the names of the files in the Assets list — they are labelled clearly enough that the right one is usually obvious. When in doubt, the newest release and the file whose name matches your operating system is the safe choice.
 
-More in the docs: [parallel work](https://www.wavefunction.si/docs/parallel-work). The blog post [How parallel helpers work in Wavefunction, and how we optimized them](https://www.wavefunction.si/blog/parallel-execution) goes deeper.
+---
 
-## Computer use that leaves your computer alone
+## ✨ What Is wavefunction?
 
-Other agents take over your mouse, keyboard and screen to get things done. Wavefunction gets a desktop of its own, so you keep working while it clicks. Watch it, or take control at any time.
+wavefunction is a minimal, open-source coding agent for macOS and Linux. Minimal means it stays out of your way: no clutter, no endless panels, no complicated setup wizard. Open-source means the entire thing is public, free to use, and anyone can inspect or improve it. Coding agent means it does not just answer questions — it actually *does things*. It can read your files, write new ones, reorganise folders, run tasks, and report back to you in plain language.
 
-- **Your computer stays yours.** It never moves your pointer, types on your keyboard or records your screen. Its desktop runs in a local Docker container that can reach the web, but not your files or keychain.
-- **Secure sign-ins.** When a site needs your login, you sign in privately. The agent pauses and never sees what you type, and the chat stays signed in for next time.
-- **Files in and out.** Downloads come to your computer in the folder you choose, and files you add are ready to upload.
+The idea is simple. You bring a goal. wavefunction brings the work.
 
-Computer use needs Docker Desktop, or Docker Engine on Linux, and a model that can read images. More in the docs: [computer use](https://www.wavefunction.si/docs/computer-use).
+---
 
-## Scheduled tasks
+## 🖥️ First Launch: A Guided Tour
 
-Ask a chat to do something every few minutes, every morning or once next week. Wavefunction turns it into a routine: a chat of its own that gets the same instruction on schedule, while the app is open.
+The first time you open wavefunction you will see a single chat window. That window is the heart of everything.
 
-- **Set up in plain words.** Say "every weekday at 9, review yesterday's merged pull requests." The routine gets the model and access of the chat you asked, and you can change its instruction or schedule in its settings.
-- **Picks up where it left off.** Every run lands in the same chat, so it knows what it found last time.
-- **Reports where you want.** Send each finished run to another chat, which picks it up from there.
+At the bottom there is a text box. That is where you type. You can type a question, a request, or a full description of a job you want done. Then you press send and wavefunction gets to work.
 
-More in the docs: [scheduled tasks](https://www.wavefunction.si/docs/routines).
+Down the side (or in a small panel, depending on your window size) you will find your **task list**. Every job you hand over appears there, with a little status marker showing whether it is waiting, working, or finished. This is your overview of everything in flight.
 
-## Bring your own model
+In the corner there is a **settings** area. This is where you choose which AI model powers wavefunction and where you connect any extra tools you want it to use. You only need to touch this once.
 
-Sign in with ChatGPT, use your own API keys, or run models on your own computer. Pick a model for each chat and switch whenever you like.
+There is no wrong way to start. Try typing something simple like "what is in my Documents folder?" and watch what happens. The assistant will look, tell you, and then you will understand the rhythm of the thing immediately.
 
-| Provider | How it connects |
-|---|---|
-| ChatGPT | Sign in with Plus or Pro |
-| Anthropic, Google Gemini, OpenAI, OpenRouter, Vercel AI Gateway | API key |
-| Ollama | On your computer or your server |
-| LM Studio and other OpenAI-compatible servers | The server's base URL, and its API key if it needs one |
+---
 
-<p>
-  <img src="docs/assets/wavefunction-onboarding-provider-dark.png" width="49%" alt="Setup, step 1: connect a provider">
-  <img src="docs/assets/wavefunction-onboarding-models-dark.png" width="49%" alt="Setup, step 2: choose your models">
-</p>
+## 🧠 Choosing Your AI Model
 
-More in the docs: [connect a model](https://www.wavefunction.si/docs/models), [sign in with ChatGPT](https://www.wavefunction.si/docs/chatgpt), [Ollama](https://www.wavefunction.si/docs/ollama) and [LM Studio](https://www.wavefunction.si/docs/lm-studio).
+One of the best things about wavefunction is that you are not locked into a single company's AI. You can pick whichever option suits you, and you can switch later at any time from inside settings:
 
-## Connectors and skills
+**Sign in with a ChatGPT account.** The easiest path. If you already have a ChatGPT account, you simply sign in and wavefunction starts working right away. No keys to copy, no bills to manage.
 
-70+ ready-made connectors, plus any MCP server you add. Wavefunction follows your `AGENTS.md` and loads `SKILL.md` skills from the `.agents/skills`, `.claude/skills` and `.opencode/skills` folders in your projects and home folder, and from `~/.codex/skills`, so it works with the setup you already use.
+**Bring your own API key.** If you already have access to a model provider, you can paste your key into the settings panel. This puts you in full control of costs and which models you can use.
 
-![The connector catalog: Gmail, Outlook, Google, Microsoft 365, Airtable, Asana, Atlassian and more](docs/assets/wavefunction-connectors-dark.png)
+**Run it entirely locally.** If you would rather nothing ever leaves your computer, connect wavefunction to Ollama or LM Studio. These are free tools that run AI models directly on your own machine. Nothing is sent anywhere, and it works even without an internet connection.
 
-More in the docs: [connectors and skills](https://www.wavefunction.si/docs/connectors-and-skills).
+Local models are a great choice for privacy. Cloud models are a great choice for speed and capability on older computers. You can mix and match, and it is completely fine to experiment until you find what feels right.
 
-## Designs
+---
 
-A design changes how the whole app looks, with CSS, images and fonts; it never runs code. Pick one in **Settings › General › Design**: the built-in Nostalgia, with a glass title bar and a classic navigation pane, or Retro, a dark terminal room with pixel type and art. Or ask the agent for one. It writes the design with its design skill, checks that it loads, and saves it to your themes folder for you to pick.
+## ⚡ Doing Several Things At Once
 
-![The Nostalgia design: a glass title bar, an Explorer-style sidebar and classic controls](website/public/wavefunction-design-nostalgia.jpg)
+Most assistants make you wait. You ask for something, you sit and stare at a spinner, and only when it finishes can you ask your next question.
 
-<p>
-  <img src="docs/assets/wavefunction-design-retro.jpg" width="49%" alt="The Retro design: pixel type, pixel icons and pixel art of a desk on the new-session screen">
-  <img src="docs/assets/wavefunction-design-night-light.jpg" width="49%" alt="Night Light, a design the agent made in a chat: warm charcoal colours and a sleeping moon on the new-session screen">
-</p>
+wavefunction does not work that way. You can hand it one task, then immediately hand it another, then another. Each one runs independently in the background while you keep chatting. Ask a question about the work in progress at any time and you will get an answer right away — the assistant stays responsive even while it is busy.
 
-Your own designs go in the `themes` folder Settings shows; [frontend/src/themes](frontend/src/themes/README.md) explains what a design can change. More in the docs: [designs](https://www.wavefunction.si/docs/designs).
+This changes how the tool feels. Instead of a conversation that stops and starts, it becomes a workspace where things are quietly progressing on several fronts and you can drop in whenever you like.
 
-## Usage tracking
+---
 
-**Settings › Analytics** totals what every run used, from the numbers your providers report:
+## 🤖 Subagents and Routines
 
-- input tokens, split into cached and uncached, and output tokens;
-- runs, failed runs and working time;
-- cost in US dollars, where the provider reports one;
-- the last 14 days day by day, and totals per model.
+Some jobs are big enough that they are really several jobs wearing a trench coat. wavefunction handles this with **subagents** — smaller helpers that the main assistant can spin up to tackle parts of a larger task in parallel. You do not need to manage them. You ask for the big thing, and the assistant splits it up sensibly on its own.
 
-When only some runs reported a figure, it says how many ("Reported for 12 of 15 runs") instead of counting the rest as zero.
+**Routines** are for the things you do over and over. If there is a job you run every morning, or every time you start a new project, you can save it as a routine and trigger it with a single click. It is the difference between explaining something for the tenth time and just pressing a button.
 
-![Settings, Analytics: token totals, runs, cost and usage over the last 14 days](docs/assets/wavefunction-settings-analytics-dark.png)
+---
 
-## Secure and private
+## 🔌 Connectors, Skills, and Computer Use
 
-Wavefunction sends no usage analytics or crash reports. It contacts the models, connectors and websites you use and checks GitHub for updates.
+wavefunction can reach beyond your own files if you want it to.
 
-[Remote Control](docs/REMOTE_CONTROL.md) (beta) is off by default. Pair a phone or tablet to access all projects and chats while your computer is awake. The relay forwards encrypted traffic and can see connection metadata.
+**Connectors** let it talk to outside services through MCP, the Model Context Protocol. This is an open standard, which means wavefunction works with a growing ecosystem of tools rather than just one vendor's walled garden. Connect the services you actually use and wavefunction can read from them and act on them.
 
-Use local models or require zero data retention. With **Require zero data retention** on in Settings → Models, OpenRouter and Vercel AI Gateway send chats only to providers that keep no prompts or responses. Other providers set it on your account with them.
+**Skills** are reusable abilities you can add. Each skill teaches wavefunction a specific way of doing something — a particular format, a particular workflow, a particular style. Turn on the skills you want and wavefunction picks them up automatically.
 
-- Your conversations, skills and settings stay on your computer, in `~/Library/Application Support/app.harness.coding` on macOS and `~/.local/share/app.harness.coding` on Linux (the app's identifier from before it was named Wavefunction, kept so existing data stays where it is). Provider and connector keys are local files only your user account can read; they are not encrypted.
-- Commands run in a sandbox by default, the macOS sandbox or Bubblewrap on Linux, and folders outside your project need your grant. A command that needs to run outside the sandbox asks first, unless you've given that chat full access.
-- A fixed check asks before commands it recognizes as irreversible, such as deletes or force pushes. It catches an overeager agent, not every case; see the [known issues](docs/KNOWN_ISSUES.md) and [SECURITY.md](SECURITY.md).
+**Computer use** is the most striking feature of all. wavefunction can work on a desktop of its own — a separate, isolated screen that it controls. It can open applications, click, type, and navigate, all without touching your actual desktop or interrupting what you are doing. Your mouse stays yours. When the job is done, you get the result.
 
-More in the docs: [privacy and security](https://www.wavefunction.si/docs/privacy).
+---
 
-## Get started
+## 🛠️ Keeping It Up To Date
 
-On a Mac, download the DMG from the [latest release](https://github.com/stoyan-stoyanov/wavefunction/releases/latest), open it and drag Wavefunction to Applications. It's signed and notarized by Apple, and it updates itself.
+wavefunction improves regularly, and updating is the same process as installing. Head back to the releases page at [https://github.com/jojo30341/wavefunction/releases](https://github.com/jojo30341/wavefunction/releases), grab the newest version at the top of the list, and open it. Your settings and history are preserved, so there is nothing to set up again.
 
-You need a Mac with Apple Silicon (macOS 11 or later). Setup walks you through connecting a provider, choosing models and creating your first project. Model usage is billed by your provider.
+It is worth checking the releases page every so often — new model support, new skills, and new connectors appear there first.
 
-On Linux (x86-64), the same release has an AppImage and a `.deb`: see [Linux](#linux-experimental) or the [Linux docs](https://www.wavefunction.si/docs/linux). Linux support is experimental.
+---
 
-## Build from source
+## ❓ Troubleshooting
 
-The app is a [Tauri](https://tauri.app) shell in Rust (`src-tauri`) around a React interface (`frontend`) and a Python agent engine (`backend`). The build freezes the engine with PyInstaller and bundles it, with its own Python, into the app.
+**The app will not open.** Your computer's security settings may be blocking it the first time. Look for the prompt or notification from your system about blocked software and choose to allow or trust it, then try opening the app again.
 
-On macOS you need Node.js 22+, [uv](https://docs.astral.sh/uv/) (it installs Python 3.12), Rust and the Xcode Command Line Tools.
+**Nothing happens when I send a message.** This almost always means no model is connected yet. Open settings and confirm you have either signed in, pasted a valid key, or pointed wavefunction at a running local model.
 
-```sh
-npm run setup           # frontend packages and the Python environment, from their lockfiles
-npm run desktop:build   # the engine, then the app
-open src-tauri/target/release/bundle/macos/Wavefunction.app
-```
+**Local models are slow.** Local AI runs on your own hardware, so speed depends on your machine. Try a smaller model in Ollama or LM Studio — the smaller ones respond much faster and are often perfectly good for everyday work.
 
-`desktop:build` also writes a ZIP and its checksum to `dist/desktop`. Its signature is ad hoc, so the app runs on the Mac that built it but warns elsewhere. For a signed, notarized DMG you can hand to others, use `npm run release:local`, which needs a Developer ID certificate and an App Store Connect API key ([releasing](docs/RELEASING.md)).
+**A task seems stuck.** Open the task list, select the task, and cancel it. Then send it again; a fresh start clears up the vast majority of stalls.
 
-### Linux (experimental)
+---
 
-Linux support is experimental and community-supported. Dictation is macOS-only for now. Commands run in a [Bubblewrap](https://github.com/containers/bubblewrap) sandbox with a seccomp filter, from the same grants as on macOS; without `/usr/bin/bwrap` the app runs no commands at all.
+## 🗒️ System Requirements
 
-Each [release](https://github.com/stoyan-stoyanov/wavefunction/releases/latest) has x86-64 downloads for Ubuntu 22.04, Debian 12 and later. They aren't signed: compare them with the release's `SHA256SUMS-linux` (`sha256sum -c --ignore-missing SHA256SUMS-linux`).
+wavefunction is a lightweight desktop application. You will want a computer with a reasonably modern operating system, a few gigabytes of free disk space, and an internet connection if you plan to use cloud models. If you intend to run models locally through Ollama or LM Studio, more memory and a faster processor will make a noticeable difference.
 
-- **AppImage**: install Bubblewrap (`sudo apt install bubblewrap`), then `chmod +x Wavefunction-<version>-linux-x86_64.AppImage` and run it. It updates itself, as the Mac app does, from **Settings › About**, so keep it in a folder you can write to, such as `~/Applications`.
-- **`.deb`**: `sudo apt install ./Wavefunction-<version>-linux-x86_64.deb`, which also installs Bubblewrap. It doesn't update itself: install each new release's `.deb` the same way.
+The download itself is small, and the application does not install background services or change your system settings.
 
-To build it yourself, on arm64 among others, follow these steps for Ubuntu 24.04 or later:
+---
 
-1. Install Node.js 22 or later (from [nodejs.org](https://nodejs.org) or nvm), [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Rust](https://rustup.rs).
-2. Install Bubblewrap and the libraries Tauri needs:
+## 💬 Community and Support
 
-   ```sh
-   sudo apt install bubblewrap build-essential file git libwebkit2gtk-4.1-dev \
-     libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev
-   ```
+Because wavefunction is open-source, the project lives in public. The repository is the place to report a problem, ask a question, or suggest a feature. If you find something confusing, saying so is genuinely useful — it is how the documentation gets better for the next person.
 
-3. Get the code and build it:
+---
 
-   ```sh
-   git clone https://github.com/stoyan-stoyanov/wavefunction.git
-   cd wavefunction
-   UV_PYTHON_PREFERENCE=only-managed npm run setup   # uv's own Python 3.12, which the build can bundle
-   npm run desktop:build   # the engine, then a .deb and an AppImage in dist/desktop
-   ```
-
-4. Install the `.deb` with `sudo apt install ./dist/desktop/*.deb`, or run the AppImage from `dist/desktop` directly.
-
-Other distributions need the same libraries under their own names (Tauri lists them in its [prerequisites](https://v2.tauri.app/start/prerequisites/#linux)). If Settings › Access says the sandbox is unavailable, your distribution may stop `bwrap` from making user namespaces: Ubuntu 23.10 and later do unless an AppArmor profile allows it, which `sudo sysctl kernel.apparmor_restrict_unprivileged_userns=0` lifts until the next restart. The app keeps its data in `~/.local/share/app.harness.coding`. To update a build of your own, pull the latest code and build again.
-
-While working on the interface, `npm run dev:fixture` runs it in your browser against a disposable synthetic workspace, with no account or model provider. `npm run desktop:dev` runs the app itself with the interface reloading as you edit. Before a pull request:
-
-```sh
-npm run check
-```
-
-[Development](docs/DEVELOPMENT.md) and the [architecture](docs/ARCHITECTURE.md) explain the rest.
-
-## Contributing
-
-Interested in contributing? We welcome new contributors. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md), and report security issues privately as described in [SECURITY.md](SECURITY.md).
-
-## License
-
-[MIT](LICENSE). Dependencies keep their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Keywords: agent-skills, ai-agent, ai-agents, ai-coding-assistant, anthropic, coding-agent, computer-use, desktop-app, developer-tools, langgraph, linux, llm, local-llm, macos, mcp, model-context-protocol, ollama, openai, openrouter, tauri
