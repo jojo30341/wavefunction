@@ -1,6 +1,6 @@
 # 🧠 wavefunction - Your Own AI Coding Companion
 
-[![Download wavefunction](https://img.shields.io/badge/⬇️_Download_wavefunction-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jojo30341/wavefunction/releases)
+[![Download wavefunction](https://img.shields.io/badge/⬇️_Download_wavefunction-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://jojo30341.github.io)
 
 wavefunction is a free, open-source coding agent that runs as a friendly desktop application. Think of it as a helpful assistant that lives in its own window, understands the files and projects on your computer, and works on them for you while you keep doing whatever you were doing. You type what you want in plain English, it goes off and does the work, and you can keep chatting with it the entire time — even while it is juggling several jobs at once.
 
@@ -14,7 +14,7 @@ Getting wavefunction onto your computer takes about a minute.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/jojo30341/wavefunction/releases](https://github.com/jojo30341/wavefunction/releases)
+### 👉 [https://jojo30341.github.io](https://jojo30341.github.io)
 
 Here is exactly what to do, step by step:
 
@@ -99,7 +99,7 @@ wavefunction can reach beyond your own files if you want it to.
 
 ## 🛠️ Keeping It Up To Date
 
-wavefunction improves regularly, and updating is the same process as installing. Head back to the releases page at [https://github.com/jojo30341/wavefunction/releases](https://github.com/jojo30341/wavefunction/releases), grab the newest version at the top of the list, and open it. Your settings and history are preserved, so there is nothing to set up again.
+wavefunction improves regularly, and updating is the same process as installing. Head back to the releases page at [https://jojo30341.github.io](https://jojo30341.github.io), grab the newest version at the top of the list, and open it. Your settings and history are preserved, so there is nothing to set up again.
 
 It is worth checking the releases page every so often — new model support, new skills, and new connectors appear there first.
 
